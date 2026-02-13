@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00         7
+  versicolor       1.00      0.88      0.93         8
+   virginica       0.89      1.00      0.94         8
+
+    accuracy                           0.96        23
+   macro avg       0.96      0.96      0.96        23
+weighted avg       0.96      0.96      0.96        23
